@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glassmorphism Login Page</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#000;
+    }
+
+    .container{
+      width:100%;
+      max-width:1150px;
+      height:720px;
+      display:flex;
+      overflow:hidden;
+      border-radius:8px;
+    }
+
+    /* LEFT IMAGE */
+    .left{
+      flex:1;
+      background:url('https://t4.ftcdn.net/jpg/01/31/55/69/360_F_131556918_yBx0ms1saqWLuaVm1wNX2OP0lXZvBrVz.jpg')
+      center/cover no-repeat;
+    }
+
+    /* RIGHT FORM */
+    .right{
+      flex:1;
+      position:relative;
+      background:rgba(17, 32, 28, 0.75);
+      backdrop-filter:blur(12px);
+      -webkit-backdrop-filter:blur(12px);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .login-box{
+      width:100%;
+      max-width:410px;
+      color:#e8eeee;
+    }
+
+    .login-box h1{
+      font-size:52px;
+      margin-bottom:12px;
+      font-weight:700;
+    }
+
+    .login-box p{
+      color:#c7c7c7;
+      margin-bottom:45px;
+      font-size:17px;
+    }
+
+    .input-group{
+      margin-bottom:35px;
+    }
+
+    .input-group label{
+      display:block;
+      margin-bottom:14px;
+      font-size:18px;
+      font-weight:600;
+    }
+
+    .input-group input{
+      width:100%;
+      background:transparent;
+      border:none;
+      border-bottom:1px solid rgba(255,255,255,0.3);
+      padding:10px 0;
+      color:#fff;
+      font-size:16px;
+      outline:none;
+    }
+
+    .input-group input::placeholder{
+      color:#bdbdbd;
+    }
+
+    .options{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:40px;
+      color:#d8d8d8;
+      font-size:15px;
+    }
+
+    .remember{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .options a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    .login-btn{
+      width:100%;
+      padding:18px;
+      border:none;
+      background:#000;
+      color:#fff;
+      font-size:22px;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+      margin-bottom:25px;
+    }
+
+    .login-btn:hover{
+      background:#111;
+    }
+
+    .register{
+      text-align:center;
+      color:#cfcfcf;
+      font-size:16px;
+    }
+
+    .register a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+      .container{
+        flex-direction:column;
+        height:auto;
+      }
+
+      .left{
+        height:300px;
+      }
+
+      .right{
+        padding:50px 25px;
+      }
+
+      .login-box h1{
+        font-size:40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT IMAGE -->
+    <div class="left"></div>
+
+    <!-- RIGHT LOGIN -->
+    <div class="right">
+
+      <div class="login-box">
+        <h1>Welcome back</h1>
+        <p>Please enter your details.</p>
+
+        <form>
+
+          <div class="input-group">
+            <label>E-mail</label>
+            <input type="email" placeholder="Enter your e-mail">
+          </div>
+
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="********">
+          </div>
+
+          <div class="options">
+            <div class="remember">
+              <input type="checkbox">
+              <span>Remember me</span>
+            </div>
+
+            <a href="#">Forgot your password?</a>
+          </div>
+
+          <button class="login-btn">Log in</button>
+
+          <div class="register">
+            Don’t have an account?
+            <a href="#">Register here</a>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
